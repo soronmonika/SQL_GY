@@ -1,0 +1,4 @@
+SELECT COUNT(DISTINCT első_szezon) FROM top10gumis;
+
+SELECT gyártó FROM top10gumis WHERE ország LIKE '%ország' ORDER BY ország DESC LIMIT 1;										
+SELECT ország, COUNT(DISTINCT gyártó) FROM top10gumis GROUP BY ország HAVING COUNT(DISTINCT gyártó) >1;										

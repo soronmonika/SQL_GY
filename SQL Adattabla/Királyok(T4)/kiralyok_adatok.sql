@@ -1,0 +1,17 @@
+INSERT INTO `királyok` (`ház`, `név`, `koronázás`, `uralkodás_vége`) VALUES
+('Cseh', 'Vencel', 1301, 1305),
+('Bajor', 'Ottó', 1305, 1307),
+('Anjou', 'I.Károly Róbert', 1308, 1342),
+('Anjou', 'I. Nagy Lajos', 1342, 1382),
+('Anjou', 'Mária', 1382, 1385),
+('Durazzói', 'II. Kis Károly', 1385, 1386),
+('Anjou', 'Mária', 1386, 1395),
+('Luxemburgi ', 'Zsigmond', 1387, 1437),
+('Habsburg', 'Albert', 1438, 1439),
+('Jagelló', 'I. Ulászló', 1440, 1444),
+('Habsburg', 'V. László', 1444, 1457),
+('Hunyadi', 'János (kormányzó)', 1446, 1453),
+('Hunyadi', 'I. Mátyás', 1458, 1490),
+('Jagelló', 'II. Ulászló', 1490, 1516),
+('Jagelló', 'II. Lajos', 1516, 1526),
+('Szapolyai', 'János', 1526, 1540);

@@ -1,0 +1,9 @@
+SELECT MIN(DISTINCT hossz) FROM barlang;	
+
+SELECT MAX(hossz) FROM barlang WHERE telepules IN ('Mánfa');					
+
+SELECT MAX(hossz) FROM barlang WHERE nev LIKE '%Y';					
+
+SELECT * FROM `barlang` WHERE hossz BETWEEN 40 AND 100;					
+
+SELECT telepules, MIN(*) AS db FROM barlang GROUP BY telepules HAVING db>2;					

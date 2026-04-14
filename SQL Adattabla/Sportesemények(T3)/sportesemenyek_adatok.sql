@@ -1,0 +1,17 @@
+INSERT INTO `sportesemenyek` (`esemeny`, `szervezo`, `datum`, `helyszin`) VALUES
+('43. Magyar Nemzetközi Tollaslabda Bajnokság\r\n', 'Magyar Tollaslabda Szövetség', '2018-11-01', 'Budaörs'),
+('8. Magyar Nemzetközi Junior Tollaslabda Bajnokság\r\n', 'Magyar Tollaslabda Szövetség', '2018-02-08', 'Pécs'),
+('HUN Challange Világkupa nemzetközi női és férfi tornaverseny\r\n', 'Magyar Torna Szövetség', '2018-09-21', 'Győr'),
+('I. Shaolin Európa Bajnokság\r\n', 'Magyar Tradicionális Kungfu és Wushu Szakszövetség', '2018-03-07', 'Budapest'),
+('BudapestMan Nemzetközi Triatlon Verseny\r\n', 'Magyar Triatlon Szövetség', '2018-06-17', 'Budapest'),
+('ETU Klubcsapat Európa Bajnokség és Felnőtt Európa Kupa\r\n', 'Magyar Triatlon Szövetség', '2018-08-25', 'Székesfehérvár'),
+('22. ITO Triatlon világkupa és junior Európa kupa\r\n', 'Magyar Triatlon Szövetség', '2018-07-07', 'Tiszaújváros'),
+('V4 Triatlon Bajnokság\r\n', 'Magyar Triatlon Szövetség', '2018-06-17', 'Budapest'),
+('2018. évi Nyíltvízi úszó világ kupa\r\n', 'Magyar Úszó Szövetség', '2018-06-23', 'Balatonfüred'),
+('DRAGON Európa-bajnokság 2018\r\n', 'Magyar Vitorlás Szövetség', '2018-05-23', 'Balatonfüred'),
+('Soling Európa-bajnokság\r\n', 'Magyar Vitorlás Szövetség', '2018-05-01', 'Alsóörs'),
+('Felnőtt női és férfi párbajtőr Grand Prix\r\n', 'Magyar Vívó Szövetség', '2018-03-23', 'Budapest'),
+('Európai Kadet körverseny\r\n', 'Magyar Vivó Szövetség', '2018-10-05', 'Budapest'),
+('Gerevich - Kovács - Kárpáti felnőtt kard világkupa\r\n', 'Magyar Vívó Szövetség', '2018-11-30', 'Győr'),
+('2018. évi FINA ifjúsági világbajnokság\r\n', 'Magyar Vízilabda Szövetség', '2018-08-11', 'Szombathely'),
+('CanalCup 2018\r\n', 'Magyar Vízisí és Wakeboard Szövetség', '2018-09-14', 'Majosháza');

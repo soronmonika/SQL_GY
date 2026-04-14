@@ -1,0 +1,7 @@
+SELECT COUNT(*) FROM promóciók WHERE nev LIKE '%2019'
+
+SELECT MIN(engedmeny) FROM promóciók WHERE nev LIKE '*2019';
+
+SELECT kezDatum FROM promóciók WHERE id=3;
+
+SELECT SZUM(engedmeny) FROM promóciók;

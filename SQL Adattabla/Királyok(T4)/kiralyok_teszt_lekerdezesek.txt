@@ -1,0 +1,7 @@
+SELECT Count(DISTINCT ház) FROM királyok				
+
+SELECT ház, név FROM királyok WHERE név LIKE '%László%' AND koronázás=1444;				
+
+SELECT ház, COUNT(név) FROM királyok GROUP BY ház;				
+				
+SELECT MAX(koronázás) FROM királyok WHERE ház='%László%';				

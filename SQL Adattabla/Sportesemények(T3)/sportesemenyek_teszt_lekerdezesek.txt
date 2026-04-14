@@ -1,0 +1,6 @@
+SELECT COUNT(DISTINCT szervezo) FROM sportesemenyek;				
+
+SELECT esemeny FROM sportesemenyek WHERE szervezo LIKE '%Vitorlás%' AND DAY(datum) = 23;				
+SELECT * FROM sportesemenyek GROUP BY helyszin HAVING COUNT(datum) > 2;				
+
+SELECT MAX(datum) FROM sportesemenyek WHERE helyszin LIKE 'füred';				

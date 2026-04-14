@@ -1,0 +1,7 @@
+SELECT COUNT(*) FROM tojások WHERE név LIKE '%tojás%';							
+
+SELECT MIN(kj) FROM tojások WHERE fehérje>1;							
+
+SELECT név FROM tojások WHERE szénhidrát BETWEEN 0.1 AND 0.2;							
+
+SELECT SUM(súly) FROM tojások WHERE név LIKE '%_tojás_%';							
